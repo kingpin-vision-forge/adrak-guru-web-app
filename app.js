@@ -124,9 +124,9 @@ document.addEventListener('DOMContentLoaded', () => {
         'variety-rec': {
             title: 'Ginger Variety Recommender',
             icon: '🌾',
-            desc: 'Intelligent decision recommender matching regional climate, soil type, and market preference with high-yielding ICAR/IISR ginger varieties.',
+            desc: 'Intelligent decision recommender matching regional climate, soil type, and market preference with high-yielding ginger varieties.',
             features: [
-                'IISR Varada, Mahima, Rejatha & Rio de Janeiro specs',
+                'Varada, Mahima, Rejatha & Rio de Janeiro specs',
                 'Oleoresin & crude fiber content filter',
                 'Dry ginger vs fresh market suitability index'
             ]
@@ -138,55 +138,55 @@ document.addEventListener('DOMContentLoaded', () => {
             features: [
                 'Daily APMC mandi green/dry ginger price feeds',
                 'Price trend forecasting & seasonal peak alerts',
-                'Direct buyer contact connect'
+                'State-wise pricing comparison tool'
             ]
         },
         'deficiency-mgmt': {
-            title: 'Ginger Deficiency Manager',
+            title: 'Nutrient Deficiency Manager',
             icon: '🍃',
-            desc: 'Symptom-based diagnostic questionnaire with visual pictorial guides to identify Nitrogen, Potassium, Calcium, Zinc, and Boron deficiencies.',
+            desc: 'Visual diagnostic tool identifying Nitrogen, Potassium, Calcium, and Zinc deficiencies through leaf symptoms with targeted fertilizer corrective steps.',
             features: [
-                'Interactive symptom Q/A decision tree',
-                'High-resolution leaf chlorosis picture library',
-                'Foliar spray & soil amendment recommendations'
+                'Pictorial symptom identification wizard',
+                'Foliar spray dosage calculator',
+                'Soil pH interaction matrix'
             ]
         },
         'pest-mgmt': {
             title: 'Ginger Pest Manager & IPM',
             icon: '🐛',
-            desc: 'Diagnostic tool with Q/A symptom engine to identify shoot borers, rhizome flies, white grubs, and scales, paired with IPM bio-control advice.',
+            desc: 'Symptom-based Integrated Pest Management wizard for shoot borer, rhizome scale, and root-knot nematode with eco-friendly bio-control measures.',
             features: [
-                'Symptom-derived diagnostic engine',
-                'Entomopathogenic nematode & Trichoderma application guide',
-                'Economic Threshold Level (ETL) action triggers'
+                'Shoot borer & rhizome scale identification',
+                'Biological control agent recommendations',
+                'IPM spraying threshold calculator'
             ]
         },
         'disease-mgmt': {
             title: 'Ginger Disease Manager',
             icon: '🔬',
-            desc: 'Forecasting & diagnostic tool for Pythium soft rot, Ralstonia bacterial wilt, and Phyllosticta leaf spot with preventive drenching schedules.',
+            desc: 'Early detection and forecasting model for Bacterial Wilt (Ralstonia) and Soft Rot (Pythium) with seed rhizome treatment guidelines.',
             features: [
-                'Weather-based disease outbreak forecasting model',
-                'Seed rhizome treatment & solarization protocols',
-                'Soil drenching dosage calculator'
+                'Bacterial wilt vs fungal soft rot differential guide',
+                'Trichoderma bio-fungicide treatment protocols',
+                'Weather-based disease epidemic alert system'
             ]
         },
         'disorder-mgmt': {
-            title: 'Ginger Disorder Manager',
+            title: 'Physiological Disorder Diagnostics',
             icon: '🩺',
-            desc: 'Diagnostic tool for physiological & abiotic disorders such as sunscorch, waterlogging stress, and rhizome splitting.',
+            desc: 'Identifies non-pathogenic disorders such as rhizome sunscald, waterlogging asphyxiation, and tip burn with corrective soil management.',
             features: [
-                'Abiotic stress symptom identification Q/A',
-                'Mulching & shade management recommendations',
-                'Soil aeration & drainage recovery steps'
+                'Sunscald vs shade management guide',
+                'Waterlogging drainage field checklist',
+                'Micronutrient toxicity indicator'
             ]
         },
         'post-harvest': {
-            title: 'Ginger Post-Harvest Manager',
+            title: 'Post-Harvest & Processing Manager',
             icon: '📦',
-            desc: 'Pictorial help & Q/A system providing step-by-step guidance on washing, curing, bleaching, essential oil extraction, and storage.',
+            desc: 'Best practices guide for washing, curing, bleaching, and storage of ginger to maximize essential oil retention and shelf life.',
             features: [
-                'Rhizome washing & curing decision guide',
+                'Rhizome washing & curing procedures',
                 'Dry ginger (Saunth) processing protocols',
                 'Cold storage parameter optimizer (12-14°C, 85-90% RH)'
             ]
@@ -199,16 +199,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 'Pre-harvest yield predictive model',
                 'Harvest timing optimizer based on fiber content',
                 'Regional production volume forecasts'
-            ]
-        },
-        'more-to-come': {
-            title: 'More Scientific Services Coming Soon',
-            icon: '✨',
-            desc: 'Our ICAR & IISR research teams are actively developing next-generation AI field diagnostic models, automated drone survey integrations, and climate-resilient crop simulation tools.',
-            features: [
-                'AI Drone Spectral Imagery Field Diagnostic Analysis',
-                'IoT Soil Moisture & Irrigation Auto-Sync Sensors',
-                'Export Market Quality & Residue Compliance Advisor'
             ]
         }
     };
